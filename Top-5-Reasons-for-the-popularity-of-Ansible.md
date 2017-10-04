@@ -1,6 +1,6 @@
 Ansible is an automation and configuration management technology used to provision, deploy, and manage compute infrastructure across cloud, virtual, and physical environments. In this course, students will learn the basics of Ansible and watch a simple Ansible playbook be created from start to finish.
 
-[Ansible](https://www.ansible.com/) is a young product, it already has wide acceptance among IT experts because of its simplicity and flexibility. In a blog post for BigPanda, Shahar Kedar, the company’s infrastructure team lead, says it’s tried other deployment automation products that proved too complex and rigid. After switching to Ansible, he reports the team created full-blown automation infrastructure within a couple months.
+Although [Ansible](https://www.ansible.com/) is a young product, it already has wide acceptance among IT experts because of its simplicity and flexibility. In a blog post for BigPanda, Shahar Kedar, the company’s infrastructure team lead, says it’s tried other deployment automation products that proved too complex and rigid. After switching to Ansible, he reports the team created full-blown automation infrastructure within a couple months.
 
 Here are the top 5 reasons Ansible is becoming the go-to solution for a variety of IT operations.
 
