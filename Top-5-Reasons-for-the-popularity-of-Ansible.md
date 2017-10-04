@@ -37,3 +37,4 @@ Ansible is one of the most popular open source automation projects on GitHub wit
 There is also Ansible Galaxy, where Ansible users provide prepackaged units of work called roles. Thousands of members are sharing thousands of these roles, which simplify tasks like provisioning infrastructure or deploying applications.
 
 The primary benefit of Ansible is it allows IT administrators to automate away the drudgery from their daily tasks. That frees them to focus on efforts that help deliver more value to the business by spending time on more important tasks. Ultimately, Ansible gives teams time to allow smart people to focus on smart things.
+[source](http://wtop.com/open-first/2017/05/5-primary-reasons-for-the-popularity-of-ansible/)
